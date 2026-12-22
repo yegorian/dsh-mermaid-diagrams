@@ -1,0 +1,23 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsh_mm_icon_link" x1="13" y1="18" x2="24" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+    <linearGradient id="dsh_mm_icon_node_a" x1="5" y1="14" x2="13" y2="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+    <linearGradient id="dsh_mm_icon_node_b" x1="23" y1="6" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#62BFF9"/>
+      <stop offset="1" stop-color="#4276E0"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#dsh_mm_icon_link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.2 18h3.1c2.2 0 2.9-1.1 2.9-3v-3.8c0-1 .6-1.55 1.6-1.55h2.4"/>
+    <path d="M13.2 18h3.1c2.2 0 2.9 1.1 2.9 3v3.8c0 1 .6 1.55 1.6 1.55h2.4"/>
+  </g>
+  <rect x="5" y="14.1" width="8.2" height="7.8" rx="2.35" fill="url(#dsh_mm_icon_node_a)"/>
+  <rect x="23.2" y="6.1" width="8.3" height="7.1" rx="2.2" fill="url(#dsh_mm_icon_node_b)"/>
+  <rect x="23.2" y="22.8" width="8.3" height="7.1" rx="2.2" fill="url(#dsh_mm_icon_node_b)"/>
+</svg>

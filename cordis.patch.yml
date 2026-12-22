@@ -1,0 +1,3 @@
+- insert:
+    - id: mermaid-diagrams
+      name: '@local/dsh-mermaid-diagrams'

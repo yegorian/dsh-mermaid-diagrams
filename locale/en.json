@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mermaid diagrams",
+    "description": "Shows fenced Mermaid code blocks in chat as diagrams. Switch between Diagram and Code, zoom with the buttons, Ctrl + mouse wheel, or trackpad pinch, drag to pan, and fit the diagram to the frame. Colors follow the active DSH light or dark theme. While an answer streams, its unfinished code stays visible; when Mermaid cannot parse a settled fence, the source and a short explanation are shown."
+  }
+}
